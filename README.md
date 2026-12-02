@@ -1,1 +1,0 @@
-# 1st-arprojectp15qs
